@@ -1,5 +1,9 @@
 # NEXORA Documentation
 
+**[Open the Live Demo](https://fitraerizal.github.io/nexora-ui-kit/)** · [View the GitHub Repository](https://github.com/fitraerizal/nexora-ui-kit)
+
+Explore the published interface before following the implementation guides.
+
 - [Getting Started](getting-started.md)
 - [Installation](installation.md)
 - [Project Structure](project-structure.md)
