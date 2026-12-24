@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
 [![Status: UI Showcase](https://img.shields.io/badge/status-UI%20showcase-blue.svg)](#project-status)
 
+**[View Live Demo](https://fitraerizal.github.io/nexora-ui-kit/)** · [Source Code](https://github.com/fitraerizal/nexora-ui-kit)
+
 **Designed & Developed by Erizal**
 
 NEXORA is a reusable frontend UI foundation for education products, learning-management interfaces, school administration systems, and learning analytics experiences. It combines a contemporary visual language, reusable CSS patterns, interactive vanilla JavaScript demonstrations, and small framework integration starters.
@@ -27,14 +29,14 @@ NEXORA is a reusable frontend UI foundation for education products, learning-man
 Requirements: a modern browser and a local static HTTP server. No Node.js build step is required for the current showcase.
 
 ```bash
-git clone https://github.com/<your-account>/<your-repository>.git
-cd <your-repository>
+git clone https://github.com/fitraerizal/nexora-ui-kit.git
+cd nexora-ui-kit
 php -S localhost:8000
 ```
 
 Alternatively, run `python -m http.server 8000`. Open `http://localhost:8000`. The standalone login preview is available at `/login.html`.
 
-Replace the placeholder GitHub URL after creating your repository. Serving over HTTP is recommended instead of opening the HTML file directly.
+Serving over HTTP is recommended instead of opening the HTML file directly.
 
 ## Project structure
 
