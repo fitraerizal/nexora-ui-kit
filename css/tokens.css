@@ -1,0 +1,62 @@
+/* NEXORA — Academic Frosted Glass palette
+   Cool classroom neutrals + scholarly teal + warm learning accents. */
+:root{
+  font-family:Inter,system-ui,sans-serif;
+  color-scheme:light;
+  --bg:#E8F0F3;
+  --surface:#F7FAFB;
+  --surface-2:#DFE9ED;
+  --text:#20343D;
+  --muted:#627780;
+  --line:#CCD9DE;
+  --primary:#347C83;
+  --primary-hover:#28666D;
+  --primary-soft:#DCECEF;
+  --cyan:#75AEBB;
+  --coral:#D58F72;
+  --lavender:#A7B7D2;
+  --success:#3D8066;
+  --warning:#B98535;
+  --danger:#B95757;
+  --shadow:0 10px 30px rgba(32,52,61,.08);
+  --radius-sm:10px;
+  --radius-md:15px;
+  --radius-lg:20px;
+  --radius-xl:24px;
+  --ease:cubic-bezier(.2,.75,.25,1);
+}
+[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#14252D;
+  --surface:#1D323B;
+  --surface-2:#29434D;
+  --text:#EAF3F5;
+  --muted:#A8BEC5;
+  --line:#38525C;
+  --primary:#80C1C5;
+  --primary-hover:#A0D3D5;
+  --primary-soft:#29474D;
+  --cyan:#91C9D2;
+  --coral:#E1A184;
+  --lavender:#AEBED8;
+  --success:#82C5A4;
+  --warning:#E0B66C;
+  --danger:#E18A83;
+  --shadow:0 12px 32px rgba(0,0,0,.24);
+}
+*{box-sizing:border-box}
+:root{
+  --focus-ring:0 0 0 3px color-mix(in srgb,var(--primary) 28%,transparent);
+  --skeleton-base:color-mix(in srgb,var(--muted) 13%,var(--surface));
+  --skeleton-shine:color-mix(in srgb,var(--muted) 23%,var(--surface));
+  --overlay:rgba(20,35,42,.48);
+}
+[data-theme=dark]{
+  --skeleton-base:#2B4650;
+  --skeleton-shine:#3A5963;
+  --overlay:rgba(0,0,0,.64);
+}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--primary) 58%,transparent);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

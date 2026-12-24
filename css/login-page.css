@@ -1,0 +1,309 @@
+/* NEXORA standalone login — warm forest glass, cropped school line-art */
+.edu-login-body{margin:0;min-height:100vh;overflow:hidden;background:#202a29;color:#f3efe5}
+.edu-login-experience{position:relative;isolation:isolate;min-height:100vh;min-height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 70% 48%,#405448 0%,#2d3d34 43%,#1d2823 100%);color:#f3efe5}
+.login-atmosphere,.login-grain{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.login-atmosphere:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(17,27,22,.52),transparent 58%,rgba(16,25,21,.24))}
+.login-ambient{position:absolute;width:42vw;height:42vw;min-width:280px;min-height:280px;border-radius:50%;filter:blur(85px);opacity:.22}
+.ambient-a{left:26%;top:6%;background:#a5b9a0}.ambient-b{right:2%;bottom:-15%;background:#c58e62;opacity:.16}
+.login-grain{opacity:.09;background-image:radial-gradient(#fff 0.55px,transparent .7px);background-size:5px 5px}
+.school-lineart-watermark{position:absolute;z-index:0;left:clamp(-430px,-29vw,-220px);top:50%;width:clamp(650px,72vw,1040px);height:min(96vh,1040px);transform:translateY(-50%);opacity:.15;pointer-events:none;filter:none}
+.school-lineart-watermark img{width:100%;height:100%;object-fit:contain;display:block}
+.login-topbar{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:28px clamp(22px,5vw,76px)}
+.login-brand{display:flex;align-items:center;gap:11px;color:#f3efe5;text-decoration:none}
+.login-brand-mark{width:39px;height:39px;border:1px solid #ffffff45;border-radius:13px;background:linear-gradient(145deg,#a5b9a0,#526b59);display:grid;place-items:center;color:#202a29;font:800 21px 'Plus Jakarta Sans';box-shadow:0 8px 28px #0003}
+.login-brand strong,.login-brand small{display:block}.login-brand strong{font:800 13px 'Plus Jakarta Sans';letter-spacing:1.7px}.login-brand small{font-size:8px;letter-spacing:1.2px;color:#c4d0c3;margin-top:3px}
+.secure-indicator{font-size:8px;letter-spacing:1.6px;color:#d3ddd1;display:flex;align-items:center;gap:9px}.secure-indicator i{width:7px;height:7px;border-radius:50%;background:#a5b9a0;box-shadow:0 0 12px #a5b9a0}
+.lock-screen{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:105px 22px 38px;text-align:center;transform:translate3d(0,0,0);transition:transform .72s cubic-bezier(.22,.78,.18,1),opacity .55s ease,visibility .55s;touch-action:pan-y;will-change:transform}
+.lock-screen.is-dragging{transition:none!important}.lock-screen.is-unlocked{transform:translate3d(0,-105%,0);opacity:0;visibility:hidden;pointer-events:none}
+.lock-center{margin:auto 0;transform:translateY(8px);max-width:700px}
+.lock-emblem{width:92px;height:92px;margin:0 auto 30px;border-radius:29px;border:1px solid #ffffff42;background:linear-gradient(145deg,#ffffff24,#ffffff08);box-shadow:0 18px 55px #0004,inset 0 1px #ffffff45;backdrop-filter:blur(18px);display:grid;place-items:center}
+.emblem-bars{height:42px;display:flex;align-items:center;gap:6px}.emblem-bars i{display:block;width:9px;border-radius:9px;background:#a5b9a0;height:24px}.emblem-bars i:nth-child(2){height:42px;background:#c58e62}.emblem-bars i:nth-child(3){height:30px;background:#d8e0d2}
+.lock-date{font-size:9px;letter-spacing:2.7px;color:#c7d2c5}
+.lock-center h1{font:700 clamp(37px,5.5vw,68px)/1.1 'Plus Jakarta Sans';letter-spacing:-2.5px;margin:20px 0 13px;color:#f3efe5}.lock-center h1 span{color:#c7d6c1}
+.lock-subtitle{font-size:13px;color:#d1dbd0}
+.lock-bottom{display:grid;justify-items:center;gap:14px;margin-top:auto}
+.swipe-unlock{display:grid;justify-items:center;gap:10px;padding:12px 26px;border:0;background:transparent;color:#f3efe5;cursor:grab;touch-action:pan-y;user-select:none}
+.swipe-track{width:49px;height:49px;border-radius:17px;border:1px solid #ffffff55;background:#ffffff13;backdrop-filter:blur(16px);display:grid;place-items:center;box-shadow:0 8px 30px #0003;animation:unlockNudge 1.55s ease-in-out infinite}
+.swipe-arrow{font-size:25px;line-height:1}.swipe-label{font-size:9px;letter-spacing:2px}.lock-footnote{font-size:8px;letter-spacing:2px;color:#aebcaf}
+@keyframes unlockNudge{0%,100%{transform:translateY(3px)}50%{transform:translateY(-5px)}}
+.glass-login{position:absolute;inset:0;z-index:1;display:grid;place-items:center;padding:100px 22px 55px;opacity:0;visibility:hidden;transform:translateY(28px);transition:opacity .58s ease,transform .68s cubic-bezier(.22,.78,.18,1),visibility .58s;pointer-events:none}
+.glass-login.is-visible{z-index:3;opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.glass-login-card{width:min(450px,100%);padding:clamp(25px,3.5vw,39px);border:1px solid #ffffff48;border-radius:27px;background:linear-gradient(145deg,#ffffff27,#ffffff0c);box-shadow:0 28px 90px #050b0780,inset 0 1px #ffffff42;backdrop-filter:blur(30px) saturate(145%);-webkit-backdrop-filter:blur(30px) saturate(145%)}
+.login-back{position:absolute;top:29px;left:clamp(22px,5vw,76px);width:43px;height:43px;border:1px solid #ffffff40;border-radius:14px;color:#fff;background:#ffffff12;backdrop-filter:blur(14px);font-size:20px;cursor:pointer}
+.school-login-brand{display:grid;justify-items:center;text-align:center;gap:8px;margin-bottom:27px}
+.school-login-logo{width:57px;height:57px;object-fit:contain;border-radius:15px}
+.school-login-name{font:700 10px/1.4 'Plus Jakarta Sans';letter-spacing:1px;color:#f3efe5}
+.school-login-platform{font-size:8px;letter-spacing:1.8px;color:#c7d5c5}
+.glass-heading{text-align:center;margin-bottom:24px}.glass-heading .eyebrow{color:#c4d5bd;font-size:9px;letter-spacing:2px}.glass-heading h2{font:800 clamp(25px,3vw,31px)/1.15 'Plus Jakarta Sans';color:#fff;margin:8px 0}.glass-heading>p:last-child{font-size:11px;color:#d7e0d5;margin:0}
+.stack-form{display:grid;gap:15px}.glass-login .field{display:grid;gap:7px;color:#f3efe5;font-size:10px;font-weight:600}
+.glass-control{background:#15201977!important;border:1px solid #ffffff38!important;color:#fff!important;border-radius:12px!important;min-height:45px;padding:0 13px!important}.glass-control::placeholder{color:#b8c5b6}.glass-control:focus{border-color:#a5b9a0!important;box-shadow:0 0 0 3px #a5b9a02b!important}
+.login-options{display:flex;align-items:center;justify-content:space-between;font-size:10px}.choice{display:flex;align-items:center;gap:7px;color:#d9e2d7}.choice input{accent-color:#a5b9a0}.text-link{border:0;background:none;color:#c6d8be;font:inherit;font-size:10px;cursor:pointer}
+.glass-submit{width:100%;min-height:46px;border:1px solid #ffffff35;background:linear-gradient(110deg,#526b59,#789b8b);box-shadow:0 10px 25px #101b1555;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:12px;color:#fff;font-weight:700}.glass-submit span{font-size:17px}
+.login-demo-note{text-align:center;color:#c4d0c2;font-size:8px;letter-spacing:1.15px;margin:0}
+.glass-footer{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:9px;color:#cbd6c8;letter-spacing:.6px}.glass-footer span{padding:0 7px;color:#c58e62}
+.login-toast{position:fixed;z-index:20;left:50%;bottom:28px;transform:translate(-50%,18px);padding:12px 18px;border:1px solid #ffffff40;border-radius:13px;background:#25352ce8;color:#f3efe5;backdrop-filter:blur(16px);font-size:12px;opacity:0;visibility:hidden;transition:.25s;max-width:calc(100vw - 36px);text-align:center}
+.login-toast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media(max-width:640px){.login-topbar{padding:19px 18px}.secure-indicator{font-size:0}.secure-indicator i{width:8px;height:8px}.school-lineart-watermark{left:-390px;width:700px;opacity:.085}.lock-center h1{letter-spacing:-1.5px}.glass-login{padding:88px 16px 54px}.glass-login-card{padding:24px 21px}.login-back{top:18px;left:18px}.glass-footer{font-size:8px}}
+@media(max-height:700px){.glass-login{padding-top:78px;padding-bottom:38px}.glass-login-card{padding:20px 25px}.school-login-brand{margin-bottom:15px}.school-login-logo{width:45px;height:45px}.glass-heading{margin-bottom:15px}.stack-form{gap:10px}.lock-emblem{width:74px;height:74px;margin-bottom:18px}}
+@media(prefers-reduced-motion:reduce){.lock-screen,.glass-login,.swipe-track{transition:none;animation:none}}
+
+/* User-provided school line-art watermark is visible behind both lock and login layers. */
+.school-lineart-watermark img{filter:none}
+.edu-login-experience::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(18,29,23,.12),transparent 55%)}
+.lock-screen,.glass-login,.login-topbar,.glass-footer{z-index:2}
+.login-topbar{z-index:5}
+.lock-screen{cursor:grab}
+.lock-screen.is-dragging{cursor:grabbing}
+.lock-screen.is-unlocked{cursor:default}
+@media(max-width:640px){
+  .school-lineart-watermark{left:-470px;width:820px;height:90vh;opacity:.12}
+}
+
+/* Keep the return control clear of the top-left NEXORA brand. */
+.login-back{
+  top:clamp(92px,12vh,126px)!important;
+  left:clamp(22px,5vw,76px)!important;
+  z-index:12!important;
+}
+@media(max-width:640px){
+  .login-back{top:88px!important;left:20px!important}
+}
+
+/* Explicit lock/login layer contract for reliable return-to-lock interaction. */
+#lockScreen{z-index:4}
+#lockScreen.is-unlocked{z-index:1}
+#glassLogin{z-index:2}
+#glassLogin.is-visible{z-index:5}
+#backToLock{position:absolute;z-index:20;pointer-events:auto;cursor:pointer}
+
+
+/* Back-to-lock control belongs to the glass login panel, not the page canvas. */
+.glass-login-card{position:relative}
+.glass-login-card .login-back{
+  position:relative!important;
+  inset:auto!important;
+  display:grid;
+  place-items:center;
+  width:38px;
+  height:38px;
+  margin:0 0 14px;
+  border:1px solid rgba(255,255,255,.34);
+  border-radius:11px;
+  color:#f3efe5;
+  background:rgba(255,255,255,.10);
+  box-shadow:inset 0 1px rgba(255,255,255,.15);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  font-size:19px;
+  line-height:1;
+  cursor:pointer;
+  transition:background .2s ease,transform .2s ease,border-color .2s ease;
+}
+.glass-login-card .login-back:hover{
+  background:rgba(255,255,255,.19);
+  border-color:rgba(255,255,255,.58);
+  transform:translateX(-2px);
+}
+.glass-login-card .login-back:focus-visible{outline:2px solid #c58e62;outline-offset:3px}
+@media(max-width:640px){
+  .glass-login-card .login-back{margin-bottom:12px}
+}
+
+
+/* NEXORA responsive login repair — structural spacing, no overlapping absolute footers. */
+.edu-login-body{min-height:100%;overflow-x:hidden;overflow-y:auto}
+.edu-login-experience{min-height:100vh;min-height:100svh;min-height:100dvh;overflow:hidden;box-sizing:border-box}
+.edu-login-experience *, .edu-login-experience *::before, .edu-login-experience *::after{box-sizing:border-box}
+.glass-login{
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  padding:clamp(112px,14vh,148px) clamp(14px,4vw,32px) max(24px, env(safe-area-inset-bottom));
+}
+.glass-login-card{flex:0 0 auto;width:min(450px,100%);margin:auto 0;padding:clamp(20px,3vw,34px)}
+.glass-login .school-login-brand{margin-bottom:clamp(14px,2.2vh,24px);gap:7px}
+.glass-login .school-login-logo{width:clamp(42px,6vw,56px);height:clamp(42px,6vw,56px)}
+.glass-login .glass-heading{margin-bottom:clamp(14px,2.2vh,22px)}
+.glass-login .stack-form{gap:clamp(10px,1.7vh,14px)}
+.glass-login .login-demo-note{max-width:100%;font-size:clamp(8px,1.8vw,9px);line-height:1.55;letter-spacing:.055em;white-space:normal;overflow-wrap:anywhere;text-wrap:pretty;padding:0 4px}
+.glass-login .glass-footer{
+  position:static;
+  inset:auto;
+  flex:0 0 auto;
+  width:min(450px,100%);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:5px 14px;
+  margin:0;
+  padding:0 8px max(4px,env(safe-area-inset-bottom));
+  text-align:center;
+  font-size:9px;
+  line-height:1.5;
+  letter-spacing:.04em;
+}
+.glass-login .glass-footer .footer-environment,
+.glass-login .glass-footer .footer-credit{display:block;max-width:100%;overflow-wrap:anywhere}
+.glass-login .glass-footer .footer-credit{color:#b8c9b7}
+.login-toast{bottom:max(18px,env(safe-area-inset-bottom))}
+
+/* On compact-height devices, let the login surface scroll instead of clipping. */
+@media(max-height:760px){
+  .glass-login{justify-content:flex-start;padding-top:104px;padding-bottom:18px}
+  .glass-login-card{margin:0}
+  .glass-login .school-login-brand{margin-bottom:12px}
+  .glass-login .school-login-logo{width:42px;height:42px}
+  .glass-login .glass-heading{margin-bottom:12px}
+  .glass-login .glass-heading h2{font-size:clamp(22px,3vw,28px)}
+  .glass-login .stack-form{gap:9px}
+  .glass-login .glass-control{min-height:42px}
+}
+@media(max-width:640px){
+  .login-topbar{padding:16px 16px}
+  .login-brand-mark{width:36px;height:36px}
+  .login-brand small{font-size:7px;letter-spacing:.9px}
+  .glass-login{padding:100px 14px max(18px,env(safe-area-inset-bottom));gap:10px}
+  .glass-login-card{width:100%;max-width:440px;padding:21px 18px;border-radius:22px}
+  .glass-login .school-login-name{font-size:9px;max-width:34ch}
+  .glass-login .school-login-platform{font-size:7px;letter-spacing:1.35px}
+  .glass-login .glass-heading h2{font-size:clamp(22px,6vw,28px);letter-spacing:-.5px}
+  .glass-login .glass-heading>p:last-child{font-size:10px}
+  .glass-login .login-options{gap:10px;flex-wrap:wrap}
+  .glass-login .choice,.glass-login .text-link{font-size:10px}
+  .glass-login .glass-footer{font-size:8px;gap:3px 10px}
+}
+@media(max-width:380px){
+  .login-brand small{display:none}
+  .glass-login{padding-inline:10px}
+  .glass-login-card{padding:18px 14px}
+  .glass-login .login-options{align-items:flex-start}
+  .glass-login .login-demo-note{font-size:7.5px;letter-spacing:.035em}
+}
+@media(max-height:620px){
+  .glass-login{padding-top:88px;padding-bottom:12px}
+  .glass-login-card{padding:16px 20px}
+  .glass-login .school-login-brand{display:grid;grid-template-columns:38px 1fr;justify-items:start;text-align:left;column-gap:10px;row-gap:2px}
+  .glass-login .school-login-logo{grid-row:span 2;width:38px;height:38px}
+  .glass-login .school-login-name{align-self:end}
+  .glass-login .school-login-platform{align-self:start}
+}
+@media(prefers-reduced-motion:reduce){.glass-login{scroll-behavior:auto}}
+
+
+/* NEXORA lock screen: padlock opens proportionally to login-panel visibility. */
+#lockScreen {
+  --unlock-progress: 0;
+}
+#lockEmblem {
+  display: grid;
+  place-items: center;
+}
+#lockEmblem .lock-emblem-icon {
+  width: 58px;
+  height: 58px;
+  overflow: visible;
+  filter: drop-shadow(0 5px 12px rgba(0,0,0,.18));
+}
+#lockEmblem .lock-emblem-shackle {
+  fill: none;
+  stroke: #dce9dc;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform-box: view-box;
+  transform-origin: 20px 29px;
+  transform: rotate(calc(var(--unlock-progress) * -48deg));
+  transition: stroke .12s linear;
+}
+#lockEmblem .lock-emblem-body {
+  fill: rgba(165,185,160,.22);
+  stroke: #dce9dc;
+  stroke-width: 3.5;
+  transition: fill .12s linear, stroke .12s linear;
+}
+#lockEmblem .lock-emblem-keyhole,
+#lockEmblem .lock-emblem-keyhole-stem {
+  fill: #e9f0e7;
+  stroke: #e9f0e7;
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: calc(1 - var(--unlock-progress) * .32);
+}
+#lockScreen[style*="--unlock-progress"] #lockEmblem .lock-emblem-body {
+  fill: rgba(165,185,160, calc(.12 + var(--unlock-progress) * .28));
+}
+@media (prefers-reduced-motion: reduce) {
+  #lockEmblem .lock-emblem-shackle,
+  #lockEmblem .lock-emblem-body {
+    transition: none;
+  }
+}
+
+
+
+/* NEXORA line-art: exactly half of the artwork container remains visible
+   at the left lock-screen endpoint and right login endpoint. */
+.edu-login-experience {
+  overflow: hidden;
+}
+.school-lineart-watermark {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: 0; /* JS sets the half-visible endpoint based on actual rendered width. */
+  width: clamp(560px, 76vw, 1040px);
+  height: min(92dvh, 980px);
+  transform: translateY(-50%);
+  opacity: .15;
+  pointer-events: none;
+  overflow: visible;
+  will-change: left, opacity;
+  transition: left .82s cubic-bezier(.22,.78,.18,1), opacity .7s ease;
+}
+.school-lineart-watermark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+@media (max-width: 1024px) {
+  .school-lineart-watermark {
+    width: clamp(520px, 92vw, 820px);
+    height: min(84dvh, 820px);
+  }
+}
+@media (max-width: 760px) {
+  .school-lineart-watermark {
+    width: clamp(460px, 118vw, 680px);
+    height: min(76dvh, 700px);
+    opacity: .12;
+  }
+}
+@media (max-width: 420px) {
+  .school-lineart-watermark {
+    width: 500px;
+    height: min(68dvh, 600px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .school-lineart-watermark {
+    transition: none !important;
+  }
+}
+
+
+/* Deterministic initial lock-screen position; JS refines this to half the rendered box. */
+#loginExperience > .school-lineart-watermark {
+  left: 0;
+  transform: translateY(-50%);
+}
