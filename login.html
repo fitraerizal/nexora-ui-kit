@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="author" content="Erizal">
+<meta name="application-name" content="NEXORA">
+<meta name="description" content="NEXORA standalone lock screen and glass login experience.">
+<title>NEXORA — Secure Learning Access</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/login-page.css">
+</head>
+<body class="edu-login-body">
+<main class="edu-login-experience" id="loginExperience">
+  <div class="login-atmosphere" aria-hidden="true">
+    <div class="login-ambient ambient-a"></div><div class="login-ambient ambient-b"></div>
+    <div class="login-grain"></div>
+  </div>
+
+  <!-- School line-art watermark: intentionally cropped on the left edge. -->
+  <div class="school-lineart-watermark" aria-hidden="true">
+    <img src="assets/branding/school-lineart-placeholder.svg" alt="">
+  </div>
+
+  <header class="login-topbar">
+    <a class="login-brand" href="index.html" aria-label="Kembali ke dashboard showcase">
+      <span class="login-brand-mark">N</span>
+      <span><strong>NEXORA</strong><small>INTELLIGENT LEARNING SPACE</small></span>
+    </a>
+    <span class="secure-indicator"><i></i> SECURE LEARNING ENVIRONMENT</span>
+  </header>
+
+  <!-- LOCK SCREEN -->
+  <section class="lock-screen" id="lockScreen" aria-label="Lock screen NEXORA">
+    <div class="lock-center">
+      <div class="lock-emblem" id="lockEmblem" aria-hidden="true">
+        <svg class="lock-emblem-icon" viewBox="0 0 64 64" role="presentation">
+          <path class="lock-emblem-shackle" d="M20 29V20a12 12 0 0 1 24 0v9" />
+          <rect class="lock-emblem-body" x="13" y="27" width="38" height="30" rx="7" />
+          <circle class="lock-emblem-keyhole" cx="32" cy="39" r="3.4" />
+          <path class="lock-emblem-keyhole-stem" d="M32 42v6" />
+        </svg>
+      </div>
+      <p class="lock-date" id="lockDate">WEDNESDAY · 24 DECEMBER</p>
+      <h1>Your learning space<br><span>awaits.</span></h1>
+      <p class="lock-subtitle">A thoughtful space to learn, teach, and grow.</p>
+    </div>
+    <div class="lock-bottom">
+      <button class="swipe-unlock" id="swipeUnlock" type="button" aria-label="Geser ke atas atau tekan untuk membuka">
+        <span class="swipe-track"><span class="swipe-arrow">↑</span></span>
+        <span class="swipe-label">SWIPE UP TO UNLOCK</span>
+      </button>
+      <p class="lock-footnote">NEXORA · LEARNING INTELLIGENCE</p>
+    </div>
+  </section>
+
+  <!-- GLASS LOGIN -->
+  <section class="glass-login" id="glassLogin" aria-hidden="true" aria-labelledby="loginHeading">
+    
+    <div class="glass-login-card">
+      <button class="login-back" id="backToLock" type="button" aria-label="Kembali ke lock screen" title="Kembali ke lock screen">←</button>
+      <div class="school-login-brand">
+        <img class="school-login-logo" id="schoolLoginLogo" src="assets/branding/school-logo-placeholder.svg" alt="Logo sekolah">
+        <strong class="school-login-name" id="schoolLoginName">SMP NEGERI 1 WANGI-WANGI SELATAN</strong>
+        <span class="school-login-platform">NEXORA LEARNING PLATFORM</span>
+      </div>
+      <div class="glass-heading">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2 id="loginHeading">Sign in to your workspace.</h2>
+        <p>Continue your journey with us.</p>
+      </div>
+      <form id="loginForm" class="stack-form">
+        <label class="field">Username
+          <input class="control glass-control" type="text" name="username" required autocomplete="username" placeholder="Enter your username">
+        </label>
+        <label class="field">Password
+          <input class="control glass-control" type="password" name="password" required autocomplete="current-password" placeholder="Enter your password">
+        </label>
+        <div class="login-options">
+          <label class="choice"><input type="checkbox" name="remember"> Remember me</label>
+          <button class="text-link" type="button" id="forgotPassword">Forgot password?</button>
+        </div>
+        <button class="button button-primary login-submit glass-submit" type="submit">Sign in <span>↗</span></button>
+        <p class="login-demo-note">DEMO MODE · ANY NON-EMPTY CREDENTIALS WILL WORK</p>
+      </form>
+    </div>
+    <p class="glass-footer"><span class="footer-environment">Protected learning environment · NEXORA</span><span class="footer-credit">Designed &amp; Developed by Erizal</span></p>
+  </section>
+
+  <div class="login-toast" id="loginToast" role="status" aria-live="polite"></div>
+</main>
+<script src="js/branding-config.js"></script>
+<script src="js/login-page.js"></script>
+</body>
+</html>
